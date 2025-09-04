@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Segreto del Folletto</title>
+<style>
+body {
+font-family: 'Trebuchet MS', sans-serif;
+text-align: center;
+padding: 50px;
+background: #f0f8ff;
+}
+h2 { color: #7b3f00; }
+p { font-size: 20px; }
+input { padding: 8px; font-size: 16px; width: 200px; }
+button { padding: 8px 16px; font-size: 16px; margin-left: 10px; cursor: pointer; }
+#badge { display: none; margin-top: 30px; }
+</style>
+</head>
+<body>
+
+<h2>🔮 Solo i lettori più attenti scopriranno il badge! 🔮</h2>
+<p>Come si chiama la sposa dello gnomo Baldassarre?</p>
+
+<input type="text" id="risposta" placeholder="Scrivi qui">
+<button onclick="controlla()">Scopri il badge</button>
+
+<div id="badge">
+<img src="https://i.imgur.com/tuobadge.png" alt="Badge del Folletto" width="200">
+</div>
+
+<script>
+function controlla() {
+const risposta = document.getElementById('risposta').value.toLowerCase().trim();
+if(risposta === "isabella") { // risposta corretta
+document.getElementById('badge').style.display = "block";
+} else {
+alert("Risposta sbagliata! Riprova.");
+}
+}
+</script>
+
+</body>
+</html>
+
+
